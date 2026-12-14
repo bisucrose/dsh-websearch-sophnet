@@ -2,6 +2,13 @@
   "name": "dsh-web-search-sophnet",
   "version": "1.2.3",
   "description": "Sophnet (sisyphus) moltbot web search provider for DeepSeek Harness — registers a search provider into ctx.web using the Sopheon Web Search API, with credential-store / environment / openclaw.json key resolution, and a Configure page on the Plugins page for the service URL, the API key and result counts.",
+  "author": "BI SUCROSE",
+  "homepage": "https://github.com/bisucrose/dsh-websearch-sophnet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bisucrose/dsh-websearch-sophnet.git"
+  },
+  "bugs": "https://github.com/bisucrose/dsh-websearch-sophnet/issues",
   "scripts": {
     "test": "node --experimental-loader ./test/resolve-peer.mjs --test test/provider.test.mjs test/host-entry.test.mjs"
   },

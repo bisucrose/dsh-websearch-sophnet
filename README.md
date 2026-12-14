@@ -2,6 +2,14 @@
 
 把你从 Sophnet 导出的 `moltbot/search/web` 搜索方法封装成 DSH 原生 **搜索 Provider**。模型仍使用 Harness 自带的 `web_search` / `web_fetch`，不新增同名工具，也不通过模型生成搜索内容。
 
+## 安装
+
+需要已安装 DeepSeek Harness（DSH）`0.3.0` 或更高版本。本包是 DSH 插件，离开 DSH 环境无法独立运行。
+
+在 DSH 中安装：**插件 → 市场 → 搜索 `dsh-web-search-sophnet`**，或通过 DSH 插件管理器安装 npm 包。
+
+安装后请先到 **插件 → 已安装 → Sophnet 联网搜索 → 配置** 填写 Sophnet API Key（见下方「配置」）。
+
 ## 功能
 
 - 注册 Provider ID：`sophnet`，接入 `ctx.web`。
