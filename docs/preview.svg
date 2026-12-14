@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="t d">
+  <title id="t">Sophnet web search in DeepSeek Harness</title>
+  <desc id="d">A web_search tool call goes to the Sophnet moltbot search endpoint and returns three source cards with title, link and snippet.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="640" height="300" rx="16" fill="url(#bg)"/>
+
+  <!-- tool call card -->
+  <rect x="32" y="40" width="190" height="92" rx="10" fill="#111827" stroke="#374151"/>
+  <rect x="32" y="40" width="190" height="6" rx="3" fill="url(#accent)"/>
+  <circle cx="54" cy="68" r="9" fill="none" stroke="#a5f3fc" stroke-width="3"/>
+  <path d="M61 75 l8 8" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round"/>
+  <rect x="78" y="60" width="96" height="9" rx="4.5" fill="#e5e7eb"/>
+  <rect x="78" y="77" width="62" height="7" rx="3.5" fill="#6b7280"/>
+  <rect x="50" y="100" width="154" height="8" rx="4" fill="#374151"/>
+  <rect x="50" y="114" width="118" height="8" rx="4" fill="#374151"/>
+
+  <!-- arrow -->
+  <path d="M232 86 H300" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+
+  <!-- endpoint card -->
+  <rect x="308" y="40" width="300" height="92" rx="10" fill="#111827" stroke="#374151"/>
+  <rect x="308" y="40" width="300" height="6" rx="3" fill="url(#accent)"/>
+  <circle cx="332" cy="70" r="8" fill="#22c55e"/>
+  <rect x="352" y="62" width="120" height="9" rx="4.5" fill="#e5e7eb"/>
+  <rect x="352" y="79" width="232" height="7" rx="3.5" fill="#6b7280"/>
+  <rect x="330" y="98" width="120" height="7" rx="3.5" fill="#4b5563"/>
+  <rect x="460" y="98" width="8" height="7" rx="3.5" fill="#4b5563"/>
+  <rect x="474" y="98" width="110" height="7" rx="3.5" fill="#4b5563"/>
+  <rect x="330" y="112" width="70" height="7" rx="3.5" fill="#374151"/>
+
+  <!-- return arrow -->
+  <path d="M458 136 V166" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+
+  <!-- result cards -->
+  <g>
+    <rect x="32" y="180" width="184" height="88" rx="10" fill="#111827" stroke="#374151"/>
+    <rect x="48" y="196" width="130" height="9" rx="4.5" fill="#a5f3fc"/>
+    <rect x="48" y="214" width="98" height="7" rx="3.5" fill="#6b7280"/>
+    <rect x="48" y="232" width="152" height="6" rx="3" fill="#374151"/>
+    <rect x="48" y="244" width="140" height="6" rx="3" fill="#374151"/>
+    <rect x="48" y="256" width="112" height="6" rx="3" fill="#374151"/>
+  </g>
+  <g>
+    <rect x="228" y="180" width="184" height="88" rx="10" fill="#111827" stroke="#374151"/>
+    <rect x="244" y="196" width="130" height="9" rx="4.5" fill="#a5f3fc"/>
+    <rect x="244" y="214" width="98" height="7" rx="3.5" fill="#6b7280"/>
+    <rect x="244" y="232" width="152" height="6" rx="3" fill="#374151"/>
+    <rect x="244" y="244" width="140" height="6" rx="3" fill="#374151"/>
+    <rect x="244" y="256" width="112" height="6" rx="3" fill="#374151"/>
+  </g>
+  <g>
+    <rect x="424" y="180" width="184" height="88" rx="10" fill="#111827" stroke="#374151"/>
+    <rect x="440" y="196" width="130" height="9" rx="4.5" fill="#a5f3fc"/>
+    <rect x="440" y="214" width="98" height="7" rx="3.5" fill="#6b7280"/>
+    <rect x="440" y="232" width="152" height="6" rx="3" fill="#374151"/>
+    <rect x="440" y="244" width="140" height="6" rx="3" fill="#374151"/>
+    <rect x="440" y="256" width="112" height="6" rx="3" fill="#374151"/>
+  </g>
+</svg>

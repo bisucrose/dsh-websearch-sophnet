@@ -1,0 +1,17 @@
+# Cordis patch layer shipped with the dsh-web-search-sophnet bundle.
+# Inserts the plugin row and its default config. It deliberately does NOT touch
+# the `web` row's `searchProvider`: a static override there is replaced-whole-row
+# config that dangles (every search fails with `configured web provider "sophnet"
+# is not registered`) whenever this bundle is disabled — the same trap documented
+# in dsh-union-search's own patch. The plugin takes over searchProvider at runtime
+# instead, and only when nothing else was explicitly selected (or the shipped
+# default is still in place); an explicit user choice always wins.
+- insert:
+    - id: web-search-sophnet
+      name: dsh-web-search-sophnet
+      config:
+        apiKeyEnv: SOPHNET_API_KEY
+        baseURL: https://www.sophnet.com
+        defaultCount: 10
+        maxCount: 10
+        timeoutMs: 15000

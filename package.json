@@ -1,0 +1,61 @@
+{
+  "name": "dsh-web-search-sophnet",
+  "version": "1.2.3",
+  "description": "Sophnet (sisyphus) moltbot web search provider for DeepSeek Harness — registers a search provider into ctx.web using the Sopheon Web Search API, with credential-store / environment / openclaw.json key resolution, and a Configure page on the Plugins page for the service URL, the API key and result counts.",
+  "scripts": {
+    "test": "node --experimental-loader ./test/resolve-peer.mjs --test test/provider.test.mjs test/host-entry.test.mjs"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "provider.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "docs",
+    "locale",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "web-search",
+    "sophnet",
+    "sisyphus"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sophnet web search",
+    "description": "Connects the Sophnet moltbot search endpoint you exported to the native DeepSeek Harness web_search tool. Calls use a Sophnet API key; the search itself spends no model tokens. Open this row's Configure page to set the service URL, the API key (stored in the credentials service) and the result counts. Results are deduplicated by URL with timeout and cancellation support; it only takes over when no other search provider was selected explicitly.",
+    "detail": "docs/DETAIL.md"
+  }
+}

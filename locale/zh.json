@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sophnet 联网搜索",
+    "description": "把从 Sophnet 导出的 moltbot 搜索接口接入 DeepSeek Harness 原生 web_search 工具。使用 Sophnet API Key 调用，搜索本身不消耗模型 Token。点本行的「配置」即可填写服务地址、API Key（写入凭据服务）与结果数量。结果按 URL 去重，支持超时与取消；仅在未显式选择其他搜索引擎时自动启用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
